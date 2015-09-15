@@ -1,0 +1,1 @@
+This just a simple overview of the _settings.scss file that allows you to customize your graphs.
