@@ -1,6 +1,6 @@
 ##Welcome to the GraphIt wiki!
 
-GraphIt is built by using D3.js and @mbostock's tutorial for D3.js. It uses the tutorials to understand D3.js but abstracts the variables so they can be accessed and modified easily. This gives GraphIt the capability to easily graph your data.
+GraphIt is built using D3.js and by following @mbostock's tutorial for D3.js. It uses the tutorials to understand D3.js but abstracts the variables so they can be accessed and modified easily. This gives GraphIt the capability to easily graph your data.
 
 ## Usage
 GraphIt currently supports the following graphs:  
