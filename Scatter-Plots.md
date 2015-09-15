@@ -12,8 +12,8 @@ The second parameter that allows for further customization of the graph is a JSO
 |w|Integer|500|Width in px |
 |h|Integer|500|Height in px |
 |where|String|"body"|HTML tag .class or #id where the graph should appear |
-|margins|Array|[20,20,20,40]|Top, right, bottom, left margins |
-|xLabel|String|"Values"|The label for the x axis |
+|margins|Array|[20,20,30,40]|Top, right, bottom, left margins |
+|xLabel|String|"Items"|The label for the x axis |
 |yLabel|String|"Values"|The label for the y axis |
 
 
