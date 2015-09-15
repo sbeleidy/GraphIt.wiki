@@ -13,7 +13,7 @@ GraphIt currently supports the following graphs:
 
 ## Installation
 
-
+`bower install graphit`
 
 ## SCSS / CSS
 GraphIt works best when your site or app uses [SCSS](http://sass-lang.com/). You can edit the _settings.scss file to customize and theme your graphs. This is covered in more depth at the [design settings](Design Settings) page. Then you can compile the code into your graphit.css file and import that to your pages to use them. 
