@@ -3,6 +3,10 @@
 GraphIt is built using D3.js and by following @mbostock's tutorial for D3.js. It uses the tutorials to understand D3.js but abstracts the variables so they can be accessed and modified easily. This gives GraphIt the capability to easily graph your data.
 
 ## Usage
+The general structure of GraphIt is to use a single function to create your graphs. For example, `barGraphIt("data.csv")`.  
+
+The function requires only one parameter which is the location of your data. It also takes a second parameter that is a JSON object. Each graph may have its own available options for the second parameter and these are covered on each graph's page.  
+
 GraphIt currently supports the following graphs:  
 [Bar Graphs](Bar Graphs)  
 [Scatter Plots](Scatter Plots)  
